@@ -1,0 +1,76 @@
+{
+  "results": [
+    {
+      "selection": "Low",
+      "active": "Low",
+      "buffer": [
+        1080,
+        675
+      ],
+      "shadow": 1024,
+      "reflection": 384,
+      "draws": 445,
+      "triangles": 589731,
+      "contextLost": false,
+      "error": 0
+    },
+    {
+      "selection": "Medium",
+      "active": "Medium",
+      "buffer": [
+        1080,
+        675
+      ],
+      "shadow": 1536,
+      "reflection": 640,
+      "draws": 505,
+      "triangles": 864833,
+      "contextLost": false,
+      "error": 0
+    },
+    {
+      "selection": "High",
+      "active": "High",
+      "buffer": [
+        1080,
+        675
+      ],
+      "shadow": 2048,
+      "reflection": 920,
+      "draws": 512,
+      "triangles": 1047342,
+      "contextLost": false,
+      "error": 0
+    },
+    {
+      "selection": "Ultra",
+      "active": "Ultra",
+      "buffer": [
+        1080,
+        675
+      ],
+      "shadow": 4096,
+      "reflection": 1480,
+      "draws": 512,
+      "triangles": 1231886,
+      "contextLost": false,
+      "error": 0
+    },
+    {
+      "selection": "Auto",
+      "active": "Low",
+      "buffer": [
+        1080,
+        675
+      ],
+      "shadow": 1024,
+      "reflection": 384,
+      "draws": 445,
+      "triangles": 589731,
+      "contextLost": false,
+      "error": 0
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}

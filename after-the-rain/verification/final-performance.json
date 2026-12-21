@@ -1,0 +1,68 @@
+{
+  "browser": "156.0.8078.79",
+  "quality": "Auto",
+  "viewport": [
+    1280,
+    800
+  ],
+  "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+  "software": true,
+  "level": "Low",
+  "threads": 3,
+  "marks": [
+    [
+      "lake:assets:start",
+      4839
+    ],
+    [
+      "lake:assets:ready",
+      6539
+    ],
+    [
+      "lake:light",
+      6927
+    ],
+    [
+      "lake:world",
+      9801
+    ],
+    [
+      "lake:render",
+      17947
+    ],
+    [
+      "lake:streamed",
+      20069
+    ]
+  ],
+  "resourceBytes": 15193964,
+  "standing": {
+    "frames": 32,
+    "elapsedMs": 6534,
+    "fps": 4.9,
+    "buffer": [
+      1117,
+      698
+    ],
+    "calls": 179,
+    "triangles": 162205,
+    "medianFrameMs": 198.4,
+    "distanceZ": 0
+  },
+  "walking": {
+    "frames": 51,
+    "elapsedMs": 7867,
+    "fps": 6.48,
+    "buffer": [
+      586,
+      366
+    ],
+    "calls": 161,
+    "triangles": 155479,
+    "medianFrameMs": 125.7,
+    "distanceZ": 13.43
+  },
+  "settingsRecentFps": 4.8,
+  "errors": [],
+  "warnings": []
+}

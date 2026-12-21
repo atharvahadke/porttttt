@@ -1,0 +1,188 @@
+{
+  "viewports": [
+    {
+      "width": 390,
+      "height": 844,
+      "broken": [],
+      "overlaps": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "broken": [],
+      "overlaps": []
+    },
+    {
+      "width": 320,
+      "height": 640,
+      "broken": [],
+      "overlaps": []
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "broken": [],
+      "overlaps": []
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "broken": [],
+      "overlaps": []
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "broken": [],
+      "overlaps": []
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "broken": [],
+      "overlaps": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "broken": [],
+      "overlaps": []
+    }
+  ],
+  "motion": {
+    "walk": 1.90921980909947,
+    "sprint": 5.317788308114819,
+    "jump": 0.7247391781285405,
+    "orbit": 0.701099417015215,
+    "zoom": 1.4846660720235945
+  },
+  "sprintTrials": [
+    {
+      "method": "rapid tap",
+      "speed": 5.317788308114819,
+      "weight": 0.9998572913226629
+    },
+    {
+      "method": "rapid tap",
+      "speed": 5.317788308114819,
+      "weight": 0.9998572913226629
+    },
+    {
+      "method": "rapid tap",
+      "speed": 5.317788308114819,
+      "weight": 0.9998572913226629
+    },
+    {
+      "method": "rapid tap",
+      "speed": 5.317788308114819,
+      "weight": 0.9998572913226629
+    },
+    {
+      "method": "rapid tap",
+      "speed": 5.317788308114819,
+      "weight": 0.9998572913226629
+    },
+    {
+      "method": "rapid tap",
+      "speed": 5.317788308114819,
+      "weight": 0.9998572913226629
+    },
+    {
+      "method": "rapid tap",
+      "speed": 5.317788308114819,
+      "weight": 0.9998572913226629
+    },
+    {
+      "method": "rapid tap",
+      "speed": 5.317788308114819,
+      "weight": 0.9998572913226629
+    },
+    {
+      "method": "rapid tap",
+      "speed": 5.317788308114819,
+      "weight": 0.9998572913226629
+    },
+    {
+      "method": "rapid tap",
+      "speed": 5.317788308114819,
+      "weight": 0.9998572913226629
+    },
+    {
+      "method": "rapid tap",
+      "speed": 5.317788308114819,
+      "weight": 0.9998572913226629
+    },
+    {
+      "method": "rapid tap",
+      "speed": 5.317788308114819,
+      "weight": 0.9998572913226629
+    },
+    {
+      "method": "second finger",
+      "speed": 5.317777905946729,
+      "weight": 0.9998442709503217
+    },
+    {
+      "method": "second finger",
+      "speed": 5.317777905946729,
+      "weight": 0.9998442709503217
+    },
+    {
+      "method": "second finger",
+      "speed": 5.317777905946729,
+      "weight": 0.9998442709503217
+    },
+    {
+      "method": "second finger",
+      "speed": 5.317777905946729,
+      "weight": 0.9998442709503217
+    },
+    {
+      "method": "second finger",
+      "speed": 5.317777905946729,
+      "weight": 0.9998442709503217
+    },
+    {
+      "method": "second finger",
+      "speed": 5.317777905946729,
+      "weight": 0.9998442709503217
+    },
+    {
+      "method": "second finger",
+      "speed": 5.317777905946729,
+      "weight": 0.9998442709503217
+    },
+    {
+      "method": "second finger",
+      "speed": 5.317777905946729,
+      "weight": 0.9998442709503217
+    },
+    {
+      "method": "second finger",
+      "speed": 5.317777905946729,
+      "weight": 0.9998442709503217
+    },
+    {
+      "method": "second finger",
+      "speed": 5.317777905946729,
+      "weight": 0.9998442709503217
+    },
+    {
+      "method": "second finger",
+      "speed": 5.317777905946729,
+      "weight": 0.9998442709503217
+    },
+    {
+      "method": "second finger",
+      "speed": 5.317777905946729,
+      "weight": 0.9998442709503217
+    }
+  ],
+  "fixedCameraTravel": 14.550838753581047,
+  "errors": [
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED"
+  ],
+  "warnings": [],
+  "issues": []
+}

@@ -1,0 +1,44 @@
+{
+  "name": "after-the-rain",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Atharva Hadke's lakeside portfolio",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview",
+    "bake:light": "node tools/bake-light.mjs",
+    "test": "npm run build && npm run test:browser",
+    "test:browser": "node tests/fallbacks.mjs && node tests/gameplay.mjs && node tests/mobile.mjs",
+    "test:perf": "node tests/performance.mjs",
+    "test:screens": "node tests/fallbacks.mjs --shots && node tests/gameplay.mjs --shots && node tests/mobile.mjs --shots",
+    "gallery": "node tests/gallery.mjs",
+    "format": "prettier --write \"src/**/*.{ts,css,json}\" \"tests/*.mjs\" vite.config.ts \"tools/*.mjs\"",
+    "film": "node tests/walk-film.mjs && node tools/encode-film.mjs",
+    "test:quality": "node tests/quality.mjs --shots",
+    "album": "node tools/album.mjs",
+    "test:album": "npm run album && node tests/album.mjs --shots"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d": "0.19.3",
+    "@fontsource-variable/manrope": "^5.2.6",
+    "@fontsource-variable/newsreader": "^5.2.6",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/three": "0.180.0",
+    "axe-core": "4.10.3",
+    "marked": "15.0.12",
+    "playwright": "^1.56.1",
+    "prettier": "3.5.3",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1",
+    "vite-plugin-wasm": "3.6.0"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}

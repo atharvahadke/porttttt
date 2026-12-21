@@ -1,0 +1,27 @@
+An emulated joystick drag was immediately followed by a sprint tap and full forward movement on the lakeside path. This probe repeated the same input sequence 24 times in Chromium. The accepted minimum was a speed above 5 m/s and a sprint animation weight above 0.8.
+
+Trial    Original speed    Original weight    Updated speed    Updated weight
+    1              5.26              0.908             5.26             0.908
+    2              1.91              0.000             5.26             0.908
+    3              5.26              0.908             5.26             0.908
+    4              1.91              0.000             5.26             0.908
+    5              1.91              0.000             5.26             0.908
+    6              1.91              0.000             5.26             0.908
+    7              1.91              0.000             5.26             0.908
+    8              1.91              0.000             5.26             0.908
+    9              1.91              0.000             5.26             0.908
+   10              1.91              0.000             5.26             0.908
+   11              1.91              0.000             5.26             0.908
+   12              1.91              0.000             5.26             0.908
+   13              1.91              0.000             5.26             0.908
+   14              1.91              0.000             5.26             0.908
+   15              1.91              0.000             5.26             0.908
+   16              1.91              0.000             5.26             0.908
+   17              1.91              0.000             5.26             0.908
+   18              1.91              0.000             5.26             0.908
+   19              1.91              0.000             5.26             0.908
+   20              1.91              0.000             5.26             0.908
+   21              1.91              0.000             5.26             0.908
+   22              1.91              0.000             5.26             0.908
+   23              1.91              0.000             5.26             0.908
+   24              1.91              0.000             5.26             0.908

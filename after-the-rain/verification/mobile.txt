@@ -1,0 +1,4 @@
+Testing Chromium 156.0.8078.79 http://127.0.0.1:4196/
+PASS touch move, stop, sprint, jump, orbit, pinch, reduced motion and missing optional asset
+PASS 12 rapid sprint taps, 12 two-thumb sprints, jump while steering and keyboard activation
+PASS map, travel, interact, Quick Portfolio and 8 portrait/landscape layouts

@@ -1,0 +1,6 @@
+Testing Chromium 156.0.8078.79 http://127.0.0.1:4196/
+PASS no-JavaScript reader, all six anchors, credits and licence files
+PASS HTML reader and credit pages at three widths
+PASS unsupported WebGL, keyboard and Quick Portfolio
+PASS required GLB retry, full model fallback and reading access
+PASS no violations in the tested axe WCAG A and AA rules

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#172320">
+  <title>__TITLE__</title>
+  <meta name="description" content="Explore __NAME__’s interactive lakeside portfolio, from the project displays in the Workshop to the radio room at the Lighthouse.">
+  <link rel="icon" href="./interface/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="./interface/arrival.webp" media="(aspect-ratio > 3/4)" as="image" fetchpriority="high">
+  <link rel="preload" href="./interface/portrait.webp" media="(max-aspect-ratio:3/4)" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="/src/ui/common.css">
+  <link rel="stylesheet" href="/src/ui/game.css">
+  <link rel="stylesheet" href="/src/ui/panels.css">
+  <link vite-ignore rel="alternate" type="text/html" href="./portfolio.html" title="Quick Portfolio">
+</head>
+<body data-scene="loading">
+  <a class="bypass" href="./portfolio.html">Skip to the HTML portfolio</a>
+  <main id="experience"><!--GAME--></main>
+  <noscript><style>#experience{display:none}</style><section class="no-js"><h1>__NAME__</h1><p>Explore this portfolio without the 3D world.</p><a href="./portfolio.html">Open Quick Portfolio →</a></section></noscript>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

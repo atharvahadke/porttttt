@@ -1,0 +1,308 @@
+{
+  "assets": {
+    "mode": "intro",
+    "models": 44,
+    "textures": 44,
+    "failures": [],
+    "events": 41,
+    "last": [
+      40,
+      40
+    ],
+    "monotone": true,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Jog",
+      "Sprint",
+      "Jump",
+      "Inspect",
+      "Turn"
+    ],
+    "marks": [
+      [
+        "lake:assets:start",
+        5380
+      ],
+      [
+        "lake:assets:ready",
+        7323
+      ],
+      [
+        "lake:light",
+        7416
+      ],
+      [
+        "lake:world",
+        10513
+      ],
+      [
+        "lake:render",
+        16979
+      ],
+      [
+        "lake:streamed",
+        18931
+      ]
+    ],
+    "renderer": "software",
+    "graphics": "Low"
+  },
+  "motion": {
+    "walk": 1.909,
+    "sprint": 5.331,
+    "jumpHeight": 0.731,
+    "landed": true
+  },
+  "bend": [
+    1.0173647364135832,
+    0.000021993431029838223,
+    7.564775165170431
+  ],
+  "collision": {
+    "times": [
+      [
+        0.0002159367286367342,
+        0.0002633039413485645,
+        18.3434094581753
+      ],
+      [
+        0.0002159367286367342,
+        0.0002633039413485645,
+        18.3434094581753
+      ],
+      [
+        0.0002159367286367342,
+        0.0002633039413485645,
+        18.3434094581753
+      ],
+      [
+        0.0002159367286367342,
+        0.0002633039413485645,
+        18.3434094581753
+      ]
+    ],
+    "wall": [
+      6.004382540588267,
+      0.1898645189081908,
+      7.448823553457032
+    ],
+    "camX": 6.077584749342088,
+    "obstruction": 0.07366771906614303,
+    "inside": true,
+    "clear": true,
+    "shore": [
+      -3.2501141247339547,
+      0.00026915264711714973,
+      25.23688369244337
+    ],
+    "top": [
+      42.486542619764805,
+      7.370158552280511,
+      4.0004947461502525
+    ],
+    "foot": [
+      26.579143933951855,
+      0.00016967408114578267,
+      4.000511446472615
+    ]
+  },
+  "footing": {
+    "Walk": {
+      "left": 3,
+      "right": 3,
+      "maxDriftMm": 23,
+      "minClearanceMm": -1,
+      "maxClearanceMm": 24
+    },
+    "Jog": {
+      "left": 3,
+      "right": 3,
+      "maxDriftMm": 12,
+      "minClearanceMm": 2,
+      "maxClearanceMm": 13
+    },
+    "Sprint": {
+      "left": 3,
+      "right": 4,
+      "maxDriftMm": 16,
+      "minClearanceMm": -4,
+      "maxClearanceMm": 14
+    }
+  },
+  "routes": [
+    {
+      "id": "home",
+      "metres": 15.478757534683654,
+      "count": 298,
+      "maxY": 0.16806629677116872,
+      "minY": -0.0001010227923397937,
+      "pos": [
+        4.884208022791427,
+        0.1902509595830925,
+        9.574129258369794
+      ],
+      "stuck": null,
+      "travelled": 13,
+      "found": "home",
+      "dist": 2.013187231792635,
+      "length": 4.703838857784139
+    },
+    {
+      "id": "workshop",
+      "metres": 39.05209217454993,
+      "count": 744,
+      "maxY": 0.10396276511996984,
+      "minY": -0.0001010227923397937,
+      "pos": [
+        9.481296908270679,
+        0.17950854917685502,
+        -8.74422831000993
+      ],
+      "stuck": null,
+      "travelled": 33,
+      "found": "workshop",
+      "dist": 1.866298204686631,
+      "length": 4.70383885778414
+    },
+    {
+      "id": "lab",
+      "metres": 47.53747612659987,
+      "count": 909,
+      "maxY": 0.0715169050246477,
+      "minY": -0.0001010227923397937,
+      "pos": [
+        22.026873568305746,
+        0.08513794325804337,
+        -6.610319059716858
+      ],
+      "stuck": null,
+      "travelled": 42,
+      "found": "lab",
+      "dist": 2.070466510450512,
+      "length": 4.703838857784138
+    },
+    {
+      "id": "archive",
+      "metres": 29.598081525571683,
+      "count": 582,
+      "maxY": 0.09171365299075841,
+      "minY": -2.772035077522328e-8,
+      "pos": [
+        20.993725047126645,
+        0.16584965556208045,
+        17.49336715732352
+      ],
+      "stuck": null,
+      "travelled": 29,
+      "found": "archive",
+      "dist": 2.045673582041673,
+      "length": 4.703838857784142
+    },
+    {
+      "id": "observatory",
+      "metres": 63.18771925766519,
+      "count": 1354,
+      "maxY": 7.3582326397746805,
+      "minY": -0.0009999981401488216,
+      "pos": [
+        42.13658534982824,
+        7.370252000634675,
+        3.9999575666073506
+      ],
+      "stuck": null,
+      "travelled": 61,
+      "found": "observatory",
+      "dist": 1.6276330672742048,
+      "length": 4.7038388577841435
+    },
+    {
+      "id": "lighthouse",
+      "metres": 73.45455997288134,
+      "count": 1388,
+      "maxY": 0.10306603605672716,
+      "minY": -0.0001010227923397937,
+      "pos": [
+        -22.163723697012756,
+        0.0978651759661734,
+        -31.999973404132348
+      ],
+      "stuck": null,
+      "travelled": 57,
+      "found": "lighthouse",
+      "dist": 2.0495677258589136,
+      "length": 4.703838857784141
+    }
+  ],
+  "exhibits": {
+    "home": "About me",
+    "workshop": "Projects",
+    "lab": "Skills",
+    "archive": "Education & achievements",
+    "observatory": "Aspirations",
+    "lighthouse": "Contact",
+    "home-1": "My background",
+    "home-2": "Interests",
+    "home-3": "Education",
+    "home-4": "Ambitions",
+    "lighthouse-1": "Email",
+    "lighthouse-2": "Profiles & résumé",
+    "lab-1": "Technology",
+    "lab-2": "Chemical engineering",
+    "lab-3": "Tools and methods",
+    "workshop-1": "LifeOS",
+    "workshop-101": "The flywheel",
+    "archive-1": "Education",
+    "archive-2": "Certificates",
+    "archive-3": "Achievements",
+    "observatory-1": "Future goals",
+    "observatory-2": "Currently learning",
+    "observatory-102": "Lake Vesper",
+    "home-103": "A note on the bench",
+    "lighthouse-104": "The little whale"
+  },
+  "audio": {
+    "rate": 44100,
+    "soles": 6
+  },
+  "quality": [
+    {
+      "name": "Medium",
+      "auto": false,
+      "width": 1152,
+      "height": 750,
+      "shadow": 1536
+    },
+    {
+      "name": "High",
+      "auto": false,
+      "width": 1152,
+      "height": 750,
+      "shadow": 2048
+    },
+    {
+      "name": "Ultra",
+      "auto": false,
+      "width": 1152,
+      "height": 750,
+      "shadow": 4096
+    },
+    {
+      "name": "Low",
+      "auto": true,
+      "width": 1094,
+      "height": 712,
+      "shadow": 1024
+    },
+    {
+      "name": "Low",
+      "auto": false,
+      "width": 1152,
+      "height": 750,
+      "shadow": 1024
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "issues": []
+}

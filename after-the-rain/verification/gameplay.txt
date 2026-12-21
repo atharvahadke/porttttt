@@ -1,0 +1,12 @@
+Testing Chromium 156.0.8078.79 http://127.0.0.1:4196/
+PASS assets, progress, intro and skip {"mode":"intro","models":44,"textures":44,"failures":[],"events":41,"last":[40,40],"monotone":true,"animations":["Idle","Walk","Jog","Sprint","Jump","Inspect","Turn"],"marks":[["lake:assets:start",5380],["lake:assets:ready",7323],["lake:light",7416],["lake:world",10513],["lake:render",16979],["lake:streamed",18931]],"renderer":"software","graphics":"Low"}
+PASS walk, jog, sprint, stop, jump, fall, land, reverse, orbit, wheel and R { walk: 1.909, sprint: 5.331, jumpHeight: 0.731, landed: true }
+PASS initial bend and manual override [ 1.0173647364135832, 0.000021993431029838223, 7.564775165170431 ]
+PASS 30/60/90/120 Hz, wall and camera collision, shoreline, ascent and descent
+PASS shoe clearance and mid-stance travel {"Walk":{"left":3,"right":3,"maxDriftMm":23,"minClearanceMm":-1,"maxClearanceMm":24},"Jog":{"left":3,"right":3,"maxDriftMm":12,"minClearanceMm":2,"maxClearanceMm":13},"Sprint":{"left":3,"right":4,"maxDriftMm":16,"minClearanceMm":-4,"maxClearanceMm":14}}
+PASS on foot from Lakeside Path to every entrance using the waypoint directions
+PASS 25 interactions, both vistas, flywheel, camera and player restoration
+PASS close during panorama transition
+PASS discoveries, waypoint, travel, home and all six Quick Portfolio sections
+PASS Web Audio, mute, volumes, camera settings, UI options, five graphics presets and replay
+PASS browser errors and tested axe WCAG A and AA rules

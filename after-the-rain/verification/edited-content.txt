@@ -1,0 +1,3 @@
+Testing Chromium 156.0.8078.79 http://127.0.0.1:4197/
+PASS static portfolio with local media, six projects, four skill groups, archive records, résumé link and contact entries at 375px
+PASS five 3D project stations, local media requests, workshop visit and six projects in Quick Portfolio

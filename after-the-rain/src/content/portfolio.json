@@ -1,0 +1,35 @@
+{
+  "name": "Atharva Hadke",
+  "title": "After the Rain",
+  "introduction": "Hi, I’m Atharva Hadke. My interests span technology and chemical engineering. Welcome to my corner of the lake.",
+  "background": "",
+  "interests": ["Technology", "Chemical engineering"],
+  "personality": "",
+  "projects": [
+    {
+      "title": "LifeOS",
+      "description": "",
+      "technologies": [],
+      "screenshots": [],
+      "demo": "",
+      "repository": ""
+    }
+  ],
+  "skills": [
+    { "category": "Technology", "details": "", "items": [] },
+    { "category": "Chemical engineering", "details": "", "items": [] },
+    { "category": "Tools and methods", "details": "", "items": [] }
+  ],
+  "education": [],
+  "certificates": [],
+  "achievements": [],
+  "goals": "",
+  "learning": [],
+  "contact": {
+    "email": "",
+    "github": "",
+    "linkedin": "",
+    "social": [],
+    "resume": ""
+  }
+}

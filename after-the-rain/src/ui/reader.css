@@ -1,0 +1,199 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+}
+body.reader {
+  background: linear-gradient(145deg, #152622, #121d1e 70%);
+  min-height: 100vh;
+}
+.reader-top,
+.folio,
+.credits {
+  max-width: 1330px;
+  margin: auto;
+  padding-inline: clamp(24px, 5.9vw, 84px);
+}
+.reader-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 36px;
+}
+.folio {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: clamp(24px, 6vw, 96px);
+  padding-block: 5vh 5rem;
+}
+.folio-nav {
+  position: sticky;
+  top: 60px;
+}
+.folio-nav h1,
+.credits h1 {
+  margin: 0.32em 0 0.56em;
+  font-size: clamp(49px, 5.4vw, 78px);
+  max-width: 9em;
+}
+.folio-nav nav {
+  display: grid;
+  max-width: 340px;
+}
+.folio-nav nav a {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--hair);
+  font-weight: 540;
+}
+.folio-nav nav small {
+  font-size: 10px;
+  color: var(--gold);
+  letter-spacing: 0.09em;
+}
+.folio-nav nav a:hover {
+  color: var(--warm);
+}
+.reader-entry {
+  margin-bottom: 80px;
+  scroll-margin-top: 22px;
+}
+.folio-art {
+  width: 100%;
+  aspect-ratio: 2.35;
+  object-fit: cover;
+  margin-bottom: 35px;
+  border-radius: 3px;
+}
+.reader-entry:target .folio-art {
+  outline: 1px solid var(--gold);
+  outline-offset: 5px;
+}
+.folio footer {
+  border-top: 1px solid var(--hair);
+  padding-top: 20px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.credits {
+  max-width: 1080px;
+  line-height: 1.75;
+  padding-bottom: 100px;
+}
+.credits h2 {
+  margin: 1.4em 0 0.62em;
+  font-size: 35px;
+}
+.credits p,
+.credits ul {
+  margin: 0.9em 0;
+  color: #d4ded7;
+}
+.credits li {
+  margin: 0.7em 0 0.7em 24px;
+}
+.credits a {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.credits main {
+  margin: 35px 0;
+}
+@media (max-width: 790px) {
+  .reader-top {
+    padding-block: 24px;
+  }
+  .reader-top .backlink {
+    font-size: 12px;
+    min-height: 42px;
+    padding: 0 14px;
+  }
+  .folio {
+    display: block;
+  }
+  .folio-nav {
+    position: static;
+    margin-bottom: 40px;
+  }
+  .folio-nav nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    max-width: none;
+  }
+  .folio-nav nav a {
+    font-size: 13px;
+    gap: 6px;
+    padding: 11px 0;
+  }
+  .folio-nav nav small {
+    font-size: 9px;
+  }
+  .reader-entry {
+    margin-bottom: 52px;
+  }
+  .folio-art {
+    aspect-ratio: 1.78;
+    margin-bottom: 26px;
+  }
+}
+@media (max-width: 390px) {
+  .reader-top .brand img {
+    display: none;
+  }
+}
+.credits h3 {
+  font-size: 26px;
+  margin: 1.56em 0 0.48em;
+}
+.credits h1 {
+  max-width: 15em;
+}
+.credits p,
+.credits li {
+  max-width: 85ch;
+  overflow-wrap: anywhere;
+}
+.credits code {
+  color: #f9eddb;
+  overflow-wrap: anywhere;
+  font-size: 0.91em;
+}
+.credits table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92em;
+  text-align: left;
+}
+.credits th,
+.credits td {
+  padding: 9px 16px 9px 2px;
+  border-bottom: 1px solid var(--hair);
+  vertical-align: top;
+}
+.credits th {
+  font-size: 0.87em;
+  color: var(--muted);
+}
+.credits td strong {
+  font-weight: 560;
+}
+@media (max-width: 655px) {
+  .credits thead {
+    position: absolute;
+    clip-path: inset(100%);
+  }
+  .credits tr {
+    display: block;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--hair);
+  }
+  .credits td {
+    display: block;
+    border: 0;
+    padding: 2px;
+  }
+}
